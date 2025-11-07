@@ -1,0 +1,32 @@
+[
+  {
+    "id": 1,
+    "title": "Nature Documentary",
+    "thumbnail": "https://placehold.co/600x360?text=Nature",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": 2,
+    "title": "Wildlife Safari",
+    "thumbnail": "https://placehold.co/600x360?text=Wildlife",
+    "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
+  },
+  {
+    "id": 3,
+    "title": "Ocean Life",
+    "thumbnail": "https://placehold.co/600x360?text=Ocean",
+    "url": "https://moctest.com/video3.m3u8"
+  },
+  {
+    "id": 4,
+    "title": "Mountains",
+    "thumbnail": "https://placehold.co/600x360?text=Mountains",
+    "url": "https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8"
+  },
+  {
+    "id": 5,
+    "title": "City Lights",
+    "thumbnail": "https://placehold.co/600x360?text=City",
+    "url": "https://bitdash-a.akamaihd.net/content/sintel/hls/playlist.m3u8"
+  }
+]

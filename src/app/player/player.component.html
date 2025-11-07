@@ -1,0 +1,15 @@
+<div class="player-wrap">
+  <h2>{{ video?.title }}</h2>
+  <div *ngIf="loading" class="loader">Buffering...</div>
+  <div *ngIf="error" class="error">{{ error }}</div>
+
+  <video controls></video>
+
+  <div class="controls">
+    <button class="btn" (click)="goBack()">Back</button>
+    <button class="btn" (click)="el.nativeElement.querySelector('video').play()">Play</button>
+    <button class="btn" (click)="el.nativeElement.querySelector('video').pause()">Pause</button>
+    <button class="btn" (click)="el.nativeElement.querySelector('video').muted = !el.nativeElement.querySelector('video').muted">Mute</button>
+  </div>
+  <div class="hint">Keyboard: ← → seek, Space play/pause, M mute, Esc back</div>
+</div>
